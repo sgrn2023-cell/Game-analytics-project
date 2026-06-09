@@ -259,14 +259,13 @@ except requests.exceptions.RequestException as e:
 
 Tennis_Analytics_Project/
 
- app.py
+ Sport_radar_API_1_sqlite3
  api_extract.py
  database.py
  queries.py
  requirements.txt
  README.md
  tennis.db
- assets
 
 # ▶️ How to Run the Project
 
@@ -276,11 +275,11 @@ git clone <your-github-repo-link>
 
 ## 2. Install Required Libraries
 
-pip install -r requirements.txt
+pip install streamlit pandas requests pillow plotly mysql-connector-python
 
 ## 3. Run Streamlit Application
 
-streamlit run app.py
+Sport_radar_API_1_sqlite3.py
 
 # 📦 Requirements
 
@@ -290,7 +289,6 @@ plotly
 requests
 mysql-connector-python
 sqlite3
-Pillow
 
 # 📚 Key Learnings
 
